@@ -1,0 +1,2 @@
+# Repository documentation is Markdown.
+*.md text eol=lf linguist-detectable=true linguist-language=Markdown
